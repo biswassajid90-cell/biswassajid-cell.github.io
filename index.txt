@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Heavens | The Stories They Forgot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- CORE DESIGN VARIABLES --- */
+        :root {
+            --bg-color: #0a0a0a;       /* Deepest Black */
+            --card-bg: #161616;        /* Slightly lighter for cards */
+            --accent: #D4AF37;         /* Metallic Gold */
+            --text-main: #e0e0e0;      /* Off-white for reading */
+            --text-muted: #a0a0a0;     /* Grey for less important text */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif; /* Clean, modern body text */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3 {
+            font-family: 'Cinzel', serif; /* Dramatic, cinematic font */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        
+        /* --- HEADER / HERO SECTION --- */
+        header {
+            text-align: center;
+            padding: 4rem 1rem;
+            border-bottom: 1px solid #333;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+        }
+
+        .brand-name {
+            font-size: 3.5rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* --- CONTENT GRID --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        .section-title {
+            border-left: 4px solid var(--accent);
+            padding-left: 1rem;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            color: #fff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        /* --- ARTICLE CARDS --- */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.1); /* Gold glow on hover */
+            border-color: var(--accent);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            background-color: #333; /* Placeholder for images */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-category {
+            color: var(--accent);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        .card-excerpt {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-more {
+            color: #fff;
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 2px;
+            font-size: 0.9rem;
+        }
+
+        /* --- NEWSLETTER SECTION (The "Attention Seeker") --- */
+        .newsletter {
+            background: #111;
+            border-top: 1px solid #333;
+            text-align: center;
+            padding: 4rem 1rem;
+            margin-top: 4rem;
+        }
+
+        .input-group {
+            margin-top: 1.5rem;
+        }
+
+        input[type="email"] {
+            padding: 1rem;
+            width: 300px;
+            border: 1px solid #333;
+            background: #000;
+            color: #fff;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 1rem 2rem;
+            background: var(--accent);
+            color: #000;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            margin-left: 0.5rem;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #fff;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #555;
+            font-size: 0.8rem;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-name">HISTORY HEAVENS</div>
+        <div class="tagline">Unearthing the stories the textbooks erased.</div>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="section-title">Latest Discoveries</h2>
+
+        <div class="grid">
+            <article class="card">
+                <div class="card-image">[Image: The Lost City]</div>
+                <div class="card-content">
+                    <span class="card-category">Ancient Civilizations</span>
+                    <h3 class="card-title">The Empire That Vanished Overnight</h3>
+                    <p class="card-excerpt">How a civilization of 5 million people disappeared without a trace in 1200 BC, leaving only ash behind.</p>
+                    <a href="#" class="read-more">Read the Full Story →</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image">[Image: Cold War Spy]</div>
+                <div class="card-content">
+                    <span class="card-category">Espionage</span>
+                    <h3 class="card-title">The Spy Who Saved the World</h3>
+                    <p class="card-excerpt">The unknown Soviet officer who refused to launch a nuclear torpedo during the Cuban Missile Crisis.</p>
+                    <a href="#" class="read-more">Read the Full Story →</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image">[Image: Victorian Poison]</div>
+                <div class="card-content">
+                    <span class="card-category">Dark History</span>
+                    <h3 class="card-title">The Deadly Green Dress</h3>
+                    <p class="card-excerpt">Why Victorian fashion was literally killing people in the 1800s using arsenic dyes.</p>
+                    <a href="#" class="read-more">Read the Full Story →</a>
+                </div>
+            </article>
+        </div>
+
+    </div>
+
+    <section class="newsletter">
+        <h2>Don't Let History Fade Away</h2>
+        <p style="color: #888; margin-top: 10px;">Join 5,000+ history buffs getting the "Weekly Unseen" straight to their inbox.</p>
+        <div class="input-group">
+            <input type="email" placeholder="Enter your email address...">
+            <button>Reveal Secrets</button>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 History Heavens. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
